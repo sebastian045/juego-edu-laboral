@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Misión Salud Gamer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Pantalla de inicio -->
+  <div id="start-screen">
+    <h1>Misión Salud Gamer</h1>
+    <p>Te enfrentarás a retos sobre salud laboral. Cada acierto te da puntos y vida. ¡No dejes que tu vida llegue a cero!</p>
+  </div>
+
+  <!-- Botón de comenzar fuera del recuadro -->
+  <div class="start-btn-container">
+    <button class="big-start-button" onclick="startGame()">🎮 ¡Comenzar Misión!</button>
+  </div>
+
+  <!-- Pantalla del juego -->
+  <div id="game-screen" style="display: none;">
+    <div id="hud">
+      <div id="score">Puntaje: <span id="score-value">0</span></div>
+      <div id="health-bar">
+        <div id="health-inner"></div>
+      </div>
+      <div id="timer">⏱️ <span id="time">30</span> s</div>
+    </div>
+
+    <div id="question-image"></div>
+    <div id="question"></div>
+    <div id="options"></div>
+    <div id="result"></div>
+    <button id="nextBtn" onclick="nextQuestion()">➡️ Siguiente</button>
+  </div>
+
+  <!-- Pantalla de finalización -->
+  <div id="end-screen" style="display: none;">
+    <h2>🏁 Misión Finalizada</h2>
+    <div id="final-score"></div>
+    <button onclick="restartGame()">🔁 Volver a jugar</button>
+  </div>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
+
